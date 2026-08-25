@@ -1,0 +1,6 @@
+# Build scripts are opt-in under pnpm. esbuild backs vitest and tsx; sharp is
+# Next's image optimizer. Nothing here runs at request time.
+allowBuilds:
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
