@@ -1,8 +1,8 @@
 name: ci
 
-# Typecheck and lint on every push and PR. Unit and e2e jobs are added by the
-# PRs that introduce the code they gate — a CI step that has nothing to run is
-# a green light that means nothing.
+# Typecheck, lint, and unit tests on every push and PR. The e2e job is added by
+# the PR that introduces the Playwright suite — a CI step that has nothing to
+# run is a green light that means nothing.
 
 on:
   push:
@@ -35,3 +35,6 @@ jobs:
 
       - name: Lint
         run: pnpm lint
+
+      - name: Unit tests
+        run: pnpm test

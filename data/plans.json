@@ -1,0 +1,7528 @@
+[
+  {
+    "id": "AD-1000",
+    "name": "Honeysuckle Bloom Cottage",
+    "style": "cottage",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 740,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "pier"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "dormer windows",
+      "board-formed entry",
+      "reading nook",
+      "cottage kitchen",
+      "outdoor living",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1001",
+    "name": "Cottonwood Trail Ranch",
+    "style": "ranch",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1120,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "side-entry laundry",
+      "no-step entry",
+      "split bedrooms",
+      "guest suite",
+      "home office",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 850,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1002",
+    "name": "Bright Hill Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1510,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "farmhouse sink",
+      "double-height great room",
+      "storage loft",
+      "drop zone",
+      "fireplace",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1003",
+    "name": "Loon Falls Cabin",
+    "style": "cabin",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 940,
+    "stories": 1.5,
+    "garageBays": 1,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "walkout",
+      "crawl"
+    ],
+    "lotFit": [
+      "sloped",
+      "wide"
+    ],
+    "features": [
+      "exposed beams",
+      "hot tub deck",
+      "screened porch",
+      "workshop space",
+      "efficient layout"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "log-and-stone cabin in the trees"
+  },
+  {
+    "id": "AD-1004",
+    "name": "Maple Grove Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2470,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "black window frames",
+      "double-height great room",
+      "metal roof accents",
+      "fireplace",
+      "storage loft",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1475,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1005",
+    "name": "Cedar Meadow Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3030,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "board and batten siding",
+      "metal roof accents",
+      "black window frames",
+      "walk-in pantry",
+      "flex room",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1400,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1006",
+    "name": "Steelgate Stead Barndominium",
+    "style": "barndominium",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3630,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "loft over shop",
+      "roll-up door",
+      "shop bay",
+      "metal exterior",
+      "screened porch",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1925,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1007",
+    "name": "Alvarado Verde Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 6130,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "casita",
+      "wine room",
+      "pool bath",
+      "arched openings",
+      "drop zone",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 3450,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1008",
+    "name": "Juniper Acres Ranch",
+    "style": "ranch",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1050,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "side-entry laundry",
+      "attached shop bay",
+      "mudroom",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1009",
+    "name": "Cedar Gate Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 1980,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "corner"
+    ],
+    "features": [
+      "board and batten siding",
+      "double-height great room",
+      "shiplap accents",
+      "black window frames",
+      "laundry on main",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 925,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1010",
+    "name": "Oakmont Traditional Traditional",
+    "style": "traditional",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1890,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "keeping room",
+      "arched interior openings",
+      "workshop space",
+      "in-law suite",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1450,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1011",
+    "name": "Larkspur Flats Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1320,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "no-step entry",
+      "wide hallways",
+      "walk-in pantry",
+      "bonus room",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1012",
+    "name": "Wexford Hall Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 3420,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "keeping room",
+      "brick and siding mix",
+      "family room",
+      "split bedrooms",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 2200,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1013",
+    "name": "Bright Gate Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2190,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "double-height great room",
+      "farmhouse sink",
+      "shiplap accents",
+      "board and batten siding",
+      "storage loft",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1400,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1014",
+    "name": "Kensington Estates Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1740,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "keeping room",
+      "formal entry",
+      "flex room",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1150,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1015",
+    "name": "Rockford Manor Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2710,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "family room",
+      "brick and siding mix",
+      "eat-in kitchen",
+      "formal entry",
+      "flex room",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 2075,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1016",
+    "name": "Ashford Ridge Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3020,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "shiplap accents",
+      "wraparound porch",
+      "farmhouse sink",
+      "laundry on main",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1750,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1017",
+    "name": "Trailhead Hollow Cabin",
+    "style": "cabin",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2000,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout",
+      "basement",
+      "pier"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "wood stove",
+      "wraparound deck",
+      "drop zone",
+      "guest suite",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 2375,
+    "imageStyle": "A-frame cabin with tall glass"
+  },
+  {
+    "id": "AD-1018",
+    "name": "Villa Vista Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 6150,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "arched openings",
+      "courtyard entry",
+      "workshop space",
+      "flex room",
+      "bonus room over garage",
+      "three-car garage"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "arched-entry Mediterranean with a courtyard"
+  },
+  {
+    "id": "AD-1019",
+    "name": "Villa Reserve Mediterranean",
+    "style": "mediterranean",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 4050,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "pool bath",
+      "arched openings",
+      "summer kitchen",
+      "wine room",
+      "drop zone",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1500,
+    "imageStyle": "stucco villa with a clay tile roof"
+  },
+  {
+    "id": "AD-1020",
+    "name": "Verano Vista Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2540,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "pool bath",
+      "stucco exterior",
+      "courtyard entry",
+      "laundry on main",
+      "large windows",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1021",
+    "name": "Oakmont Way Traditional",
+    "style": "traditional",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1450,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide",
+      "corner"
+    ],
+    "features": [
+      "formal entry",
+      "arched interior openings",
+      "eat-in kitchen",
+      "keeping room",
+      "covered porch",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1022",
+    "name": "Ridgeline Works Barndominium",
+    "style": "barndominium",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1550,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "shop bay",
+      "loft over shop",
+      "outdoor living",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 825,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1023",
+    "name": "Montecito Terrace Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 6400,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "arched openings",
+      "pool bath",
+      "stucco exterior",
+      "casita",
+      "laundry on main",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 2650,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1024",
+    "name": "Windmill Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2300,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "wraparound porch",
+      "black window frames",
+      "double-height great room",
+      "shiplap accents",
+      "flex room",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 1450,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1025",
+    "name": "Midtown Twins Duplex",
+    "style": "duplex",
+    "beds": 6,
+    "baths": 4.5,
+    "sqft": 2550,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "mirrored units",
+      "per-unit laundry",
+      "home office",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 1025,
+    "imageStyle": "single-story duplex with separate porches"
+  },
+  {
+    "id": "AD-1026",
+    "name": "Horizon Frame Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2040,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "monochrome exterior",
+      "floating stair",
+      "indoor-outdoor flow",
+      "in-law suite",
+      "workshop space",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 1525,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1027",
+    "name": "Highland Place Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3400,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "arched interior openings",
+      "family room",
+      "kitchen island",
+      "mudroom",
+      "guest suite",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 2600,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1028",
+    "name": "Longview Flats Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2790,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "single-level living",
+      "attached shop bay",
+      "no-step entry",
+      "outdoor living",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 1675,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1029",
+    "name": "Ridgeline Barndo Barndominium",
+    "style": "barndominium",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2690,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "loft over shop",
+      "RV bay",
+      "wide-open interior",
+      "roll-up door",
+      "screened porch",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 1650,
+    "imageStyle": "post-frame barndo with a long porch"
+  },
+  {
+    "id": "AD-1030",
+    "name": "Thistle Nook Cottage",
+    "style": "cottage",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1390,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "pier",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "efficient footprint",
+      "board-formed entry",
+      "reading nook",
+      "front porch swing",
+      "covered porch",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1031",
+    "name": "Serrano Reserve Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 5880,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "summer kitchen",
+      "courtyard entry",
+      "laundry on main",
+      "storage loft",
+      "screened porch",
+      "three-car garage"
+    ],
+    "description": "",
+    "priceUSD": 3225,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1032",
+    "name": "Alder Terrace Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2520,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "stone accents",
+      "craftsman trim package",
+      "workshop space",
+      "open concept",
+      "walk-in pantry",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 1625,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1033",
+    "name": "Horizon Line Contemporary",
+    "style": "contemporary",
+    "beds": 5,
+    "baths": 5,
+    "sqft": 4860,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "cantilevered deck",
+      "floor-to-ceiling glass",
+      "clerestory windows",
+      "open concept",
+      "mudroom",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 2825,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1034",
+    "name": "Willow Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1580,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "farmhouse sink",
+      "black window frames",
+      "mudroom",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1150,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1035",
+    "name": "Thistle Cottage Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1620,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "walkout"
+    ],
+    "lotFit": [
+      "corner",
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "board-formed entry",
+      "efficient footprint",
+      "reading nook",
+      "front porch swing",
+      "open concept",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1036",
+    "name": "Ellsworth House Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 4110,
+    "stories": 1.5,
+    "garageBays": 4,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "shuttered windows",
+      "twin fireplaces",
+      "butler's pantry",
+      "home office",
+      "covered porch",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 2800,
+    "imageStyle": "center-hall colonial with paired chimneys"
+  },
+  {
+    "id": "AD-1037",
+    "name": "Auburn House Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2080,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "stone accents",
+      "built-in cabinetry",
+      "window seat",
+      "screened porch",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1375,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1038",
+    "name": "Casa Vista Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 4530,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard",
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "summer kitchen",
+      "stucco exterior",
+      "wine room",
+      "outdoor living",
+      "kitchen island",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 2925,
+    "imageStyle": "stucco villa with a clay tile roof"
+  },
+  {
+    "id": "AD-1039",
+    "name": "Brookfield Park Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1450,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "walkout",
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "formal entry",
+      "family room",
+      "drop zone",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 1125,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1040",
+    "name": "Birchwood Row Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2660,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "built-in cabinetry",
+      "stone accents",
+      "window seat",
+      "exposed rafter tails",
+      "workshop space",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 2250,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1041",
+    "name": "Chestnut Bungalow Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1740,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "built-in cabinetry",
+      "window seat",
+      "covered porch",
+      "in-law suite",
+      "drop zone",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 1175,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1042",
+    "name": "Riverton Park Traditional",
+    "style": "traditional",
+    "beds": 5,
+    "baths": 3.5,
+    "sqft": 2360,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "brick and siding mix",
+      "arched interior openings",
+      "family room",
+      "guest suite",
+      "vaulted ceilings",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 1700,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1043",
+    "name": "Stonegate Traditional Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1960,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "arched interior openings",
+      "formal entry",
+      "laundry on main",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 875,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1044",
+    "name": "Rockford Point Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2990,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "formal entry",
+      "family room",
+      "eat-in kitchen",
+      "workshop space",
+      "guest suite",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 2000,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1045",
+    "name": "Beacon Manor Colonial",
+    "style": "colonial",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2990,
+    "stories": 3,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "butler's pantry",
+      "formal dining",
+      "outdoor living",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 1900,
+    "imageStyle": "white clapboard colonial with black shutters"
+  },
+  {
+    "id": "AD-1046",
+    "name": "Wexford Point Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2620,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "brick and siding mix",
+      "formal entry",
+      "eat-in kitchen",
+      "drop zone",
+      "in-law suite",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 1900,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1047",
+    "name": "Cedar Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1540,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "board and batten siding",
+      "wraparound porch",
+      "drop zone",
+      "storage loft",
+      "split bedrooms",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1150,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1048",
+    "name": "Alder Craft Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2530,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "coffered ceilings",
+      "stone accents",
+      "bonus room",
+      "covered porch",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 1950,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1049",
+    "name": "Auburn Square Craftsman",
+    "style": "craftsman",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1380,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "coffered ceilings",
+      "stone accents",
+      "large windows",
+      "covered porch",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1050",
+    "name": "Willow Farm Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1810,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "wraparound porch",
+      "shiplap accents",
+      "screened porch",
+      "mudroom",
+      "fireplace",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 1525,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1051",
+    "name": "Loon Perch Cabin",
+    "style": "cabin",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1850,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "lake views",
+      "wraparound deck",
+      "guest suite",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1125,
+    "imageStyle": "log-and-stone cabin in the trees"
+  },
+  {
+    "id": "AD-1052",
+    "name": "Bunkhouse Forge Barndominium",
+    "style": "barndominium",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2550,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "loft over shop",
+      "shop bay",
+      "post-frame construction",
+      "vaulted ceilings",
+      "large windows",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1675,
+    "imageStyle": "metal-clad barndominium with a shop bay"
+  },
+  {
+    "id": "AD-1053",
+    "name": "Redbud Basin Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2290,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow"
+    ],
+    "features": [
+      "no-step entry",
+      "wide hallways",
+      "rear patio",
+      "flex room",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1750,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1054",
+    "name": "Eastgate Units Duplex",
+    "style": "duplex",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 3480,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow",
+      "corner"
+    ],
+    "features": [
+      "rental income",
+      "separate entries",
+      "mirrored units",
+      "in-law suite",
+      "split bedrooms",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 2375,
+    "imageStyle": "single-story duplex with separate porches"
+  },
+  {
+    "id": "AD-1055",
+    "name": "Hawthorne Commons Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2120,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "window seat",
+      "coffered ceilings",
+      "mudroom",
+      "kitchen island",
+      "open concept",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 1850,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1056",
+    "name": "Bunkhouse Shop Barndominium",
+    "style": "barndominium",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2510,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "RV bay",
+      "shop bay",
+      "wide-open interior",
+      "post-frame construction",
+      "mudroom",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "post-frame barndo with a long porch"
+  },
+  {
+    "id": "AD-1057",
+    "name": "Sunset Rise Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2750,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "rear patio",
+      "side-entry laundry",
+      "covered porch",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1925,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1058",
+    "name": "Slate Atelier Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2210,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl",
+      "pier"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "floor-to-ceiling glass",
+      "monochrome exterior",
+      "mudroom",
+      "workshop space",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 1975,
+    "imageStyle": "cedar-and-glass modern box"
+  },
+  {
+    "id": "AD-1059",
+    "name": "Redbud Spur Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2180,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "wide hallways",
+      "no-step entry",
+      "large windows",
+      "outdoor living",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1050,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1060",
+    "name": "Kingsley Commons Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1780,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "built-in cabinetry",
+      "coffered ceilings",
+      "exposed rafter tails",
+      "craftsman trim package",
+      "fireplace",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1375,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1061",
+    "name": "Lumen House Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3070,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "pier"
+    ],
+    "lotFit": [
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "flat roof planes",
+      "outdoor living",
+      "fireplace",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 2900,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1062",
+    "name": "Cedar Hill Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 3.5,
+    "sqft": 2520,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "shiplap accents",
+      "farmhouse sink",
+      "board and batten siding",
+      "laundry on main",
+      "large windows",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1063",
+    "name": "Foxglove Haven Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1810,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "front porch swing",
+      "board-formed entry",
+      "reading nook",
+      "drop zone",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1000,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1064",
+    "name": "Eastgate Commons Duplex",
+    "style": "duplex",
+    "beds": 2,
+    "baths": 2.5,
+    "sqft": 1980,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "rental income",
+      "unit metering",
+      "guest suite",
+      "large windows",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "single-story duplex with separate porches"
+  },
+  {
+    "id": "AD-1065",
+    "name": "Thistle Lane Cottage",
+    "style": "cottage",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1270,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "reading nook",
+      "dormer windows",
+      "front porch swing",
+      "efficient footprint",
+      "kitchen island",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 1400,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1066",
+    "name": "Auburn Terrace Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1280,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "tapered porch columns",
+      "fireplace",
+      "split bedrooms",
+      "laundry on main",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 975,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1067",
+    "name": "Rockford Crossing Traditional",
+    "style": "traditional",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2950,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "formal entry",
+      "arched interior openings",
+      "keeping room",
+      "eat-in kitchen",
+      "drop zone",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1350,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1068",
+    "name": "Sterling Cottage Craftsman",
+    "style": "craftsman",
+    "beds": 5,
+    "baths": 3.5,
+    "sqft": 2590,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "coffered ceilings",
+      "tapered porch columns",
+      "exposed rafter tails",
+      "craftsman trim package",
+      "bonus room",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1975,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1069",
+    "name": "Palma Mar Mediterranean",
+    "style": "mediterranean",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2610,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "arched openings",
+      "summer kitchen",
+      "courtyard entry",
+      "pool bath",
+      "guest suite",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1070",
+    "name": "Marigold Corner Cottage",
+    "style": "cottage",
+    "beds": 1,
+    "baths": 1.5,
+    "sqft": 840,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "reading nook",
+      "board-formed entry",
+      "front porch swing",
+      "cottage kitchen",
+      "large windows",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "storybook cottage with dormers"
+  },
+  {
+    "id": "AD-1071",
+    "name": "Ashford Barn Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1780,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "board and batten siding",
+      "wraparound porch",
+      "black window frames",
+      "farmhouse sink",
+      "open concept",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 1100,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1072",
+    "name": "Hollow Grove Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1950,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "double-height great room",
+      "shiplap accents",
+      "in-law suite",
+      "split bedrooms",
+      "workshop space",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 1325,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1073",
+    "name": "Grayson Field Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2260,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "farmhouse sink",
+      "shiplap accents",
+      "black window frames",
+      "metal roof accents",
+      "bonus room",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1200,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1074",
+    "name": "Larkspur Acres Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1550,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "rear patio",
+      "no-step entry",
+      "attached shop bay",
+      "storage loft",
+      "walk-in pantry",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1075",
+    "name": "Auburn Cottage Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1830,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "craftsman trim package",
+      "kitchen island",
+      "screened porch",
+      "workshop space",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 1525,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1076",
+    "name": "Nordic Loft Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2550,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "floor-to-ceiling glass",
+      "monochrome exterior",
+      "floating stair",
+      "outdoor living",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 2100,
+    "imageStyle": "cedar-and-glass modern box"
+  },
+  {
+    "id": "AD-1077",
+    "name": "Bellavista Court Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5,
+    "sqft": 4880,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "summer kitchen",
+      "stucco exterior",
+      "clay tile roof",
+      "guest suite",
+      "split bedrooms",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 2450,
+    "imageStyle": "stucco villa with a clay tile roof"
+  },
+  {
+    "id": "AD-1078",
+    "name": "Honeysuckle Porch Cottage",
+    "style": "cottage",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1330,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "front porch swing",
+      "board-formed entry",
+      "vaulted ceilings",
+      "open concept",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 1000,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1079",
+    "name": "Willow Barn Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2990,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "board and batten siding",
+      "farmhouse sink",
+      "fireplace",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 1375,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1080",
+    "name": "Hawthorne Place Craftsman",
+    "style": "craftsman",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1430,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "coffered ceilings",
+      "craftsman trim package",
+      "drop zone",
+      "kitchen island",
+      "fireplace",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1081",
+    "name": "Whitfield Landing Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3590,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "symmetrical facade",
+      "shuttered windows",
+      "center hall",
+      "fireplace",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 2075,
+    "imageStyle": "center-hall colonial with paired chimneys"
+  },
+  {
+    "id": "AD-1082",
+    "name": "Kingsley Court Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3310,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "window seat",
+      "tapered porch columns",
+      "split bedrooms",
+      "covered porch",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 2175,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1083",
+    "name": "Larkspur Rise Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2100,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "wide hallways",
+      "attached shop bay",
+      "single-level living",
+      "mudroom",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1350,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1084",
+    "name": "Windmill Meadow Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2240,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "black window frames",
+      "shiplap accents",
+      "wraparound porch",
+      "in-law suite",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 1000,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1085",
+    "name": "Pinehurst Bend Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2400,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "walkout",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "attached shop bay",
+      "wide hallways",
+      "screened porch",
+      "guest suite",
+      "drop zone",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 1725,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1086",
+    "name": "Larkspur Ranch Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2360,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout",
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "attached shop bay",
+      "single-level living",
+      "rear patio",
+      "wide hallways",
+      "mudroom",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1300,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1087",
+    "name": "Hamilton Row Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 4000,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "center hall",
+      "shuttered windows",
+      "dentil molding",
+      "split bedrooms",
+      "vaulted ceilings",
+      "three-car garage"
+    ],
+    "description": "",
+    "priceUSD": 2100,
+    "imageStyle": "center-hall colonial with paired chimneys"
+  },
+  {
+    "id": "AD-1088",
+    "name": "Periwinkle Lane Cottage",
+    "style": "cottage",
+    "beds": 1,
+    "baths": 1.5,
+    "sqft": 1030,
+    "stories": 1.5,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner",
+      "narrow"
+    ],
+    "features": [
+      "cottage kitchen",
+      "efficient footprint",
+      "board-formed entry",
+      "drop zone",
+      "in-law suite",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "storybook cottage with dormers"
+  },
+  {
+    "id": "AD-1089",
+    "name": "Alvarado Bay Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 6420,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "stucco exterior",
+      "pool bath",
+      "clay tile roof",
+      "vaulted ceilings",
+      "workshop space",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 2750,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1090",
+    "name": "Hamilton Commons Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3400,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "dentil molding",
+      "symmetrical facade",
+      "formal dining",
+      "laundry on main",
+      "mudroom",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 2300,
+    "imageStyle": "center-hall colonial with paired chimneys"
+  },
+  {
+    "id": "AD-1091",
+    "name": "Axis Frame Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1430,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "narrow"
+    ],
+    "features": [
+      "floor-to-ceiling glass",
+      "indoor-outdoor flow",
+      "clerestory windows",
+      "walk-in pantry",
+      "mudroom",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 1325,
+    "imageStyle": "cedar-and-glass modern box"
+  },
+  {
+    "id": "AD-1092",
+    "name": "Slate Point Contemporary",
+    "style": "contemporary",
+    "beds": 5,
+    "baths": 5,
+    "sqft": 5130,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "floating stair",
+      "monochrome exterior",
+      "clerestory windows",
+      "guest suite",
+      "bonus room",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1093",
+    "name": "Ashford Grove Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3210,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "double-height great room",
+      "board and batten siding",
+      "metal roof accents",
+      "shiplap accents",
+      "drop zone",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 2650,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1094",
+    "name": "Riverton Station Traditional",
+    "style": "traditional",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2450,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "brick and siding mix",
+      "keeping room",
+      "arched interior openings",
+      "drop zone",
+      "laundry on main",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1175,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1095",
+    "name": "Ironwood Hangar Barndominium",
+    "style": "barndominium",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2750,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "pier"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "post-frame construction",
+      "shop bay",
+      "open concept",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 1025,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1096",
+    "name": "Honeysuckle Landing Cottage",
+    "style": "cottage",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1380,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "dormer windows",
+      "cottage kitchen",
+      "large windows",
+      "home office",
+      "open concept",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 875,
+    "imageStyle": "storybook cottage with dormers"
+  },
+  {
+    "id": "AD-1097",
+    "name": "Nestled Unit ADU",
+    "style": "adu",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 970,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "backyard cottage",
+      "compact footprint",
+      "kitchenette",
+      "bonus room",
+      "covered porch",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 950,
+    "imageStyle": "compact ADU with a shed roof"
+  },
+  {
+    "id": "AD-1098",
+    "name": "Marigold Haven Cottage",
+    "style": "cottage",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1390,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "narrow",
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "reading nook",
+      "dormer windows",
+      "board-formed entry",
+      "bonus room",
+      "vaulted ceilings",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1099",
+    "name": "Nestled Cottage ADU",
+    "style": "adu",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 900,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "pier",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "backyard cottage",
+      "separate entrance",
+      "aging in place",
+      "fireplace",
+      "drop zone",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 1025,
+    "imageStyle": "single-room efficiency ADU with tall windows"
+  },
+  {
+    "id": "AD-1100",
+    "name": "Slate Modern Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1950,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "clerestory windows",
+      "cantilevered deck",
+      "vaulted ceilings",
+      "large windows",
+      "storage loft",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 1100,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1101",
+    "name": "Wexford Station Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3260,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "keeping room",
+      "arched interior openings",
+      "brick and siding mix",
+      "formal entry",
+      "screened porch",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1850,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1102",
+    "name": "Bluebird Porch Cottage",
+    "style": "cottage",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 710,
+    "stories": 2,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "dormer windows",
+      "efficient footprint",
+      "mudroom",
+      "home office",
+      "outdoor living",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "small gabled cottage with a picket fence"
+  },
+  {
+    "id": "AD-1103",
+    "name": "Homestead Hangar Barndominium",
+    "style": "barndominium",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3230,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "sloped",
+      "wide"
+    ],
+    "features": [
+      "metal exterior",
+      "shop bay",
+      "wide-open interior",
+      "guest suite",
+      "flex room",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 2250,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1104",
+    "name": "Fairchild Place Traditional",
+    "style": "traditional",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 2060,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "arched interior openings",
+      "eat-in kitchen",
+      "family room",
+      "formal entry",
+      "flex room",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 1350,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1105",
+    "name": "Horizon Edge Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3100,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "cantilevered deck",
+      "floating stair",
+      "clerestory windows",
+      "split bedrooms",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 2250,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1106",
+    "name": "Serrano Vista Mediterranean",
+    "style": "mediterranean",
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 5820,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "summer kitchen",
+      "stucco exterior",
+      "casita",
+      "vaulted ceilings",
+      "bonus room",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "arched-entry Mediterranean with a courtyard"
+  },
+  {
+    "id": "AD-1107",
+    "name": "Cedar Ridge Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2660,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "shiplap accents",
+      "farmhouse sink",
+      "black window frames",
+      "storage loft",
+      "mudroom",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1975,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1108",
+    "name": "Solstice Frame Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2210,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "floor-to-ceiling glass",
+      "clerestory windows",
+      "flat roof planes",
+      "fireplace",
+      "home office",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 2175,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1109",
+    "name": "Quail Bend Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 1810,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "single-level living",
+      "no-step entry",
+      "rear patio",
+      "wide hallways",
+      "drop zone",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1110",
+    "name": "Sunset Flats Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2660,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "wide hallways",
+      "rear patio",
+      "attached shop bay",
+      "side-entry laundry",
+      "bonus room",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 2100,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1111",
+    "name": "Ellsworth Estate Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3820,
+    "stories": 1.5,
+    "garageBays": 4,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "twin fireplaces",
+      "symmetrical facade",
+      "butler's pantry",
+      "formal dining",
+      "laundry on main",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 2675,
+    "imageStyle": "center-hall colonial with paired chimneys"
+  },
+  {
+    "id": "AD-1112",
+    "name": "Northwind Retreat Cabin",
+    "style": "cabin",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1230,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "pier"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "tongue-and-groove interior",
+      "exposed beams",
+      "sleeping loft",
+      "guest suite",
+      "storage loft",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 975,
+    "imageStyle": "log-and-stone cabin in the trees"
+  },
+  {
+    "id": "AD-1113",
+    "name": "Alder Commons Craftsman",
+    "style": "craftsman",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1470,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "craftsman trim package",
+      "built-in cabinetry",
+      "tapered porch columns",
+      "window seat",
+      "covered porch",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1114",
+    "name": "Copper Place Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1210,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "craftsman trim package",
+      "coffered ceilings",
+      "built-in cabinetry",
+      "covered porch",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1115",
+    "name": "Elkhorn Retreat Cabin",
+    "style": "cabin",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1130,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "wraparound deck",
+      "sleeping loft",
+      "exposed beams",
+      "tongue-and-groove interior",
+      "fireplace",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 1200,
+    "imageStyle": "log-and-stone cabin in the trees"
+  },
+  {
+    "id": "AD-1116",
+    "name": "Whisper Perch Cabin",
+    "style": "cabin",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2180,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "pier"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "hot tub deck",
+      "sleeping loft",
+      "wood stove",
+      "mudroom",
+      "guest suite",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 1925,
+    "imageStyle": "gable-front cabin with a deep deck"
+  },
+  {
+    "id": "AD-1117",
+    "name": "Juniper Basin Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2400,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "wide",
+      "corner",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "rear patio",
+      "wide hallways",
+      "home office",
+      "walk-in pantry",
+      "covered porch",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1850,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1118",
+    "name": "Lantern Cottage Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1730,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "stone accents",
+      "craftsman trim package",
+      "exposed rafter tails",
+      "window seat",
+      "walk-in pantry",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1175,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1119",
+    "name": "Rosemary Bloom Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1600,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "cottage kitchen",
+      "board-formed entry",
+      "laundry on main",
+      "home office",
+      "outdoor living",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 1275,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1120",
+    "name": "Anvil Hangar Barndominium",
+    "style": "barndominium",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 4110,
+    "stories": 1,
+    "garageBays": 4,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "post-frame construction",
+      "roll-up door",
+      "metal exterior",
+      "home office",
+      "workshop space",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 1625,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1121",
+    "name": "Maple Creek Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2870,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "metal roof accents",
+      "shiplap accents",
+      "double-height great room",
+      "guest suite",
+      "home office",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 2175,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1122",
+    "name": "Willow Ridge Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 3560,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "metal roof accents",
+      "wraparound porch",
+      "drop zone",
+      "flex room",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 2675,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1123",
+    "name": "Ashgrove Manor Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2000,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "brick and siding mix",
+      "keeping room",
+      "arched interior openings",
+      "in-law suite",
+      "vaulted ceilings",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 1300,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1124",
+    "name": "Aspen Bluff Cabin",
+    "style": "cabin",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1270,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "pier",
+      "walkout"
+    ],
+    "lotFit": [
+      "narrow",
+      "sloped",
+      "standard"
+    ],
+    "features": [
+      "tongue-and-groove interior",
+      "wraparound deck",
+      "exposed beams",
+      "wood stove",
+      "covered porch",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 975,
+    "imageStyle": "log-and-stone cabin in the trees"
+  },
+  {
+    "id": "AD-1125",
+    "name": "Maple Ridge Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2190,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "wraparound porch",
+      "shiplap accents",
+      "board and batten siding",
+      "black window frames",
+      "split bedrooms",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1650,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1126",
+    "name": "Tiny Suite ADU",
+    "style": "adu",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 700,
+    "stories": 1.5,
+    "garageBays": 1,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "pier"
+    ],
+    "lotFit": [
+      "narrow",
+      "corner"
+    ],
+    "features": [
+      "kitchenette",
+      "compact footprint",
+      "outdoor living",
+      "home office",
+      "flex room",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 900,
+    "imageStyle": "backyard casita with a small porch"
+  },
+  {
+    "id": "AD-1127",
+    "name": "Nordic Atelier Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2770,
+    "stories": 3,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "clerestory windows",
+      "flat roof planes",
+      "cantilevered deck",
+      "monochrome exterior",
+      "storage loft",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1825,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1128",
+    "name": "Union Duplex Duplex",
+    "style": "duplex",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1930,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "narrow"
+    ],
+    "features": [
+      "separate entries",
+      "mirrored units",
+      "unit metering",
+      "shared firewall",
+      "screened porch",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "narrow-lot duplex with front-load garages"
+  },
+  {
+    "id": "AD-1129",
+    "name": "Quail Basin Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2570,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "crawl"
+    ],
+    "lotFit": [
+      "sloped",
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "single-level living",
+      "attached shop bay",
+      "workshop space",
+      "home office",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1475,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1130",
+    "name": "Garden ADU ADU",
+    "style": "adu",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 520,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "kitchenette",
+      "murphy bed ready",
+      "compact footprint",
+      "open one-room layout",
+      "covered porch",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "compact ADU with a shed roof"
+  },
+  {
+    "id": "AD-1131",
+    "name": "Axis Line Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3840,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "floor-to-ceiling glass",
+      "cantilevered deck",
+      "floating stair",
+      "clerestory windows",
+      "flex room",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 2350,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1132",
+    "name": "Clover Landing Cottage",
+    "style": "cottage",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 710,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "board-formed entry",
+      "cottage kitchen",
+      "reading nook",
+      "flex room",
+      "drop zone",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "small gabled cottage with a picket fence"
+  },
+  {
+    "id": "AD-1133",
+    "name": "Lumen Modern Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3970,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "pier"
+    ],
+    "lotFit": [
+      "standard",
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "monochrome exterior",
+      "indoor-outdoor flow",
+      "floating stair",
+      "large windows",
+      "open concept",
+      "three-car garage"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1134",
+    "name": "Wexford Estates Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 3670,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "family room",
+      "brick and siding mix",
+      "home office",
+      "open concept",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 2325,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1135",
+    "name": "Salem Commons Colonial",
+    "style": "colonial",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2140,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "center hall",
+      "symmetrical facade",
+      "home office",
+      "open concept",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 900,
+    "imageStyle": "white clapboard colonial with black shutters"
+  },
+  {
+    "id": "AD-1136",
+    "name": "Hollow Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 2790,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "double-height great room",
+      "board and batten siding",
+      "farmhouse sink",
+      "storage loft",
+      "guest suite",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 1975,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1137",
+    "name": "Sterling Square Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1490,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "stone accents",
+      "tapered porch columns",
+      "built-in cabinetry",
+      "craftsman trim package",
+      "large windows",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 1125,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1138",
+    "name": "Sage Acres Ranch",
+    "style": "ranch",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1310,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "rear patio",
+      "attached shop bay",
+      "outdoor living",
+      "bonus room",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 925,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1139",
+    "name": "Marigold Landing Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 930,
+    "stories": 1.5,
+    "garageBays": 1,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "dormer windows",
+      "board-formed entry",
+      "front porch swing",
+      "efficient footprint",
+      "walk-in pantry",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1140",
+    "name": "Maple Meadow Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2050,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "board and batten siding",
+      "shiplap accents",
+      "black window frames",
+      "metal roof accents",
+      "large windows",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 1050,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1141",
+    "name": "Willow Field Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2720,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "wraparound porch",
+      "black window frames",
+      "shiplap accents",
+      "farmhouse sink",
+      "home office",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1475,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1142",
+    "name": "Longview Prairie Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1960,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "rear patio",
+      "side-entry laundry",
+      "kitchen island",
+      "bonus room",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1143",
+    "name": "Kingsley House Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1450,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "coffered ceilings",
+      "built-in cabinetry",
+      "drop zone",
+      "home office",
+      "vaulted ceilings",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1275,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1144",
+    "name": "Homestead Loft Barndominium",
+    "style": "barndominium",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3030,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "pier",
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "wide-open interior",
+      "metal exterior",
+      "shop bay",
+      "mudroom",
+      "vaulted ceilings",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1600,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1145",
+    "name": "Honeysuckle Corner Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1440,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "cottage kitchen",
+      "efficient footprint",
+      "board-formed entry",
+      "kitchen island",
+      "home office",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 1475,
+    "imageStyle": "shingled seaside cottage"
+  },
+  {
+    "id": "AD-1146",
+    "name": "Devonshire Landing Colonial",
+    "style": "colonial",
+    "beds": 5,
+    "baths": 4,
+    "sqft": 3720,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "twin fireplaces",
+      "shuttered windows",
+      "formal dining",
+      "butler's pantry",
+      "laundry on main",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 2600,
+    "imageStyle": "white clapboard colonial with black shutters"
+  },
+  {
+    "id": "AD-1147",
+    "name": "Mesa Bend Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1030,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "side-entry laundry",
+      "wide hallways",
+      "vaulted ceilings",
+      "fireplace",
+      "in-law suite",
+      "efficient layout"
+    ],
+    "description": "",
+    "priceUSD": 825,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1148",
+    "name": "Oakmont Estates Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1720,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "arched interior openings",
+      "keeping room",
+      "brick and siding mix",
+      "bonus room",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1050,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1149",
+    "name": "Maple Field Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 5,
+    "baths": 3.5,
+    "sqft": 3230,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "metal roof accents",
+      "farmhouse sink",
+      "guest suite",
+      "in-law suite",
+      "split bedrooms",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 1950,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1150",
+    "name": "Slate Frame Contemporary",
+    "style": "contemporary",
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 4480,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "clerestory windows",
+      "floating stair",
+      "monochrome exterior",
+      "home office",
+      "vaulted ceilings",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 2950,
+    "imageStyle": "cedar-and-glass modern box"
+  },
+  {
+    "id": "AD-1151",
+    "name": "Bright Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2400,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "double-height great room",
+      "black window frames",
+      "board and batten siding",
+      "shiplap accents",
+      "laundry on main",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1450,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1152",
+    "name": "Lantern Square Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2780,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "craftsman trim package",
+      "window seat",
+      "home office",
+      "mudroom",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1975,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1153",
+    "name": "Balsam Cabin Cabin",
+    "style": "cabin",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1660,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "crawl"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "wraparound deck",
+      "tongue-and-groove interior",
+      "wood stove",
+      "guest suite",
+      "open concept",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 1300,
+    "imageStyle": "gable-front cabin with a deep deck"
+  },
+  {
+    "id": "AD-1154",
+    "name": "Prairie Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1900,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "shiplap accents",
+      "wraparound porch",
+      "metal roof accents",
+      "board and batten siding",
+      "workshop space",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1450,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1155",
+    "name": "Brookfield Crossing Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1960,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "brick and siding mix",
+      "formal entry",
+      "home office",
+      "screened porch",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1550,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1156",
+    "name": "Wexford Place Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3570,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab",
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "eat-in kitchen",
+      "keeping room",
+      "arched interior openings",
+      "flex room",
+      "split bedrooms",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1625,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1157",
+    "name": "Chestnut Commons Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2080,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "sloped",
+      "standard",
+      "narrow"
+    ],
+    "features": [
+      "stone accents",
+      "window seat",
+      "laundry on main",
+      "outdoor living",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 1175,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1158",
+    "name": "Devonshire Colony Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3160,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "formal dining",
+      "twin fireplaces",
+      "center hall",
+      "in-law suite",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 2425,
+    "imageStyle": "symmetrical red-brick colonial"
+  },
+  {
+    "id": "AD-1159",
+    "name": "Grayson Lane Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2110,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "farmhouse sink",
+      "black window frames",
+      "wraparound porch",
+      "metal roof accents",
+      "home office",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 1550,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1160",
+    "name": "Windmill Barn Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 3590,
+    "stories": 2,
+    "garageBays": 4,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "metal roof accents",
+      "farmhouse sink",
+      "split bedrooms",
+      "mudroom",
+      "vaulted ceilings",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 2050,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1161",
+    "name": "Oakmont Park Traditional",
+    "style": "traditional",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1550,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "formal entry",
+      "brick and siding mix",
+      "family room",
+      "eat-in kitchen",
+      "screened porch",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 875,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1162",
+    "name": "Mesa Spur Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1410,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "single-level living",
+      "rear patio",
+      "attached shop bay",
+      "side-entry laundry",
+      "split bedrooms",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 900,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1163",
+    "name": "Aperture Form Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3000,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "pier"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "flat roof planes",
+      "vaulted ceilings",
+      "covered porch",
+      "bonus room",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 2150,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1164",
+    "name": "Pocket Loft ADU",
+    "style": "adu",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 450,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "backyard cottage",
+      "murphy bed ready",
+      "home office",
+      "workshop space",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "single-room efficiency ADU with tall windows"
+  },
+  {
+    "id": "AD-1165",
+    "name": "Kingsley Terrace Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 1940,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "sloped",
+      "narrow"
+    ],
+    "features": [
+      "built-in cabinetry",
+      "window seat",
+      "exposed rafter tails",
+      "fireplace",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1500,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1166",
+    "name": "Timberline Retreat Cabin",
+    "style": "cabin",
+    "beds": 2,
+    "baths": 2.5,
+    "sqft": 1540,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "pier",
+      "slab"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "wraparound deck",
+      "tongue-and-groove interior",
+      "exposed beams",
+      "vaulted ceilings",
+      "outdoor living",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 1675,
+    "imageStyle": "gable-front cabin with a deep deck"
+  },
+  {
+    "id": "AD-1167",
+    "name": "Quail Rise Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1540,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "no-step entry",
+      "wide hallways",
+      "single-level living",
+      "attached shop bay",
+      "split bedrooms",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1168",
+    "name": "Lantern Place Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 2020,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "stone accents",
+      "exposed rafter tails",
+      "tapered porch columns",
+      "home office",
+      "screened porch",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1775,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1169",
+    "name": "Solstice Edge Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1900,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "cantilevered deck",
+      "monochrome exterior",
+      "floor-to-ceiling glass",
+      "in-law suite",
+      "mudroom",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1725,
+    "imageStyle": "cedar-and-glass modern box"
+  },
+  {
+    "id": "AD-1170",
+    "name": "Highland Manor Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3700,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "family room",
+      "keeping room",
+      "drop zone",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 1675,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1171",
+    "name": "Windmill Ridge Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1710,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "board and batten siding",
+      "black window frames",
+      "shiplap accents",
+      "wraparound porch",
+      "drop zone",
+      "covered porch"
+    ],
+    "description": "",
+    "priceUSD": 1000,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1172",
+    "name": "Vantage Frame Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2430,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "pier"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "cantilevered deck",
+      "vaulted ceilings",
+      "outdoor living",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 2150,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1173",
+    "name": "Lantern Row Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2330,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "window seat",
+      "built-in cabinetry",
+      "tapered porch columns",
+      "walk-in pantry",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 1275,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1174",
+    "name": "Second House ADU",
+    "style": "adu",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 710,
+    "stories": 1.5,
+    "garageBays": 1,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "pier",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "separate entrance",
+      "aging in place",
+      "walk-in pantry",
+      "guest suite",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "backyard casita with a small porch"
+  },
+  {
+    "id": "AD-1175",
+    "name": "Ashford Meadow Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1900,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "farmhouse sink",
+      "metal roof accents",
+      "double-height great room",
+      "screened porch",
+      "kitchen island",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 1575,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1176",
+    "name": "Bright Farm Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3330,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "black window frames",
+      "farmhouse sink",
+      "metal roof accents",
+      "wraparound porch",
+      "screened porch",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 1525,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1177",
+    "name": "Camden Cottage Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2990,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "craftsman trim package",
+      "stone accents",
+      "window seat",
+      "large windows",
+      "in-law suite",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 2650,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1178",
+    "name": "Granite Retreat Cabin",
+    "style": "cabin",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1140,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl",
+      "walkout"
+    ],
+    "lotFit": [
+      "sloped"
+    ],
+    "features": [
+      "hot tub deck",
+      "wood stove",
+      "covered porch",
+      "outdoor living",
+      "efficient layout"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "gable-front cabin with a deep deck"
+  },
+  {
+    "id": "AD-1179",
+    "name": "Hamilton Colony Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2280,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow"
+    ],
+    "features": [
+      "formal dining",
+      "twin fireplaces",
+      "shuttered windows",
+      "kitchen island",
+      "drop zone",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 950,
+    "imageStyle": "white clapboard colonial with black shutters"
+  },
+  {
+    "id": "AD-1180",
+    "name": "Estrella Bay Mediterranean",
+    "style": "mediterranean",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3890,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "casita",
+      "courtyard entry",
+      "outdoor living",
+      "guest suite",
+      "three-car garage"
+    ],
+    "description": "",
+    "priceUSD": 2625,
+    "imageStyle": "arched-entry Mediterranean with a courtyard"
+  },
+  {
+    "id": "AD-1181",
+    "name": "Pocket Unit ADU",
+    "style": "adu",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 640,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "pier"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "murphy bed ready",
+      "aging in place",
+      "backyard cottage",
+      "screened porch",
+      "walk-in pantry",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "compact ADU with a shed roof"
+  },
+  {
+    "id": "AD-1182",
+    "name": "Cedar Grove Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 3380,
+    "stories": 1.5,
+    "garageBays": 4,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "double-height great room",
+      "shiplap accents",
+      "black window frames",
+      "wraparound porch",
+      "in-law suite",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 2850,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1183",
+    "name": "Copper House Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2250,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "stone accents",
+      "coffered ceilings",
+      "workshop space",
+      "vaulted ceilings",
+      "laundry on main",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1400,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1184",
+    "name": "Whitfield Colony Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2960,
+    "stories": 3,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "center hall",
+      "twin fireplaces",
+      "formal dining",
+      "dentil molding",
+      "split bedrooms",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1625,
+    "imageStyle": "white clapboard colonial with black shutters"
+  },
+  {
+    "id": "AD-1185",
+    "name": "Vector Loft Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 3.5,
+    "sqft": 3870,
+    "stories": 1,
+    "garageBays": 4,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "clerestory windows",
+      "cantilevered deck",
+      "floating stair",
+      "indoor-outdoor flow",
+      "kitchen island",
+      "flex room"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1186",
+    "name": "Redbud Bend Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1450,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "rear patio",
+      "wide hallways",
+      "single-level living",
+      "side-entry laundry",
+      "walk-in pantry",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1187",
+    "name": "Kensington Point Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2330,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "family room",
+      "keeping room",
+      "storage loft",
+      "mudroom",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1725,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1188",
+    "name": "Sterling Bungalow Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 2290,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "coffered ceilings",
+      "window seat",
+      "craftsman trim package",
+      "vaulted ceilings",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1100,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1189",
+    "name": "Stonegate Point Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3430,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "keeping room",
+      "eat-in kitchen",
+      "formal entry",
+      "home office",
+      "open concept",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 2325,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1190",
+    "name": "Meridian Line Contemporary",
+    "style": "contemporary",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1480,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "walkout",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "indoor-outdoor flow",
+      "floating stair",
+      "clerestory windows",
+      "flex room",
+      "storage loft",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 825,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1191",
+    "name": "Riverton Estates Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2620,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "keeping room",
+      "eat-in kitchen",
+      "bonus room",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1825,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1192",
+    "name": "Harvest Meadow Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3080,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "metal roof accents",
+      "farmhouse sink",
+      "workshop space",
+      "storage loft",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1875,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1193",
+    "name": "Birchwood Place Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1980,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow",
+      "standard"
+    ],
+    "features": [
+      "coffered ceilings",
+      "stone accents",
+      "tapered porch columns",
+      "built-in cabinetry",
+      "home office",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1025,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1194",
+    "name": "Concord Row Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3070,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "twin fireplaces",
+      "butler's pantry",
+      "formal dining",
+      "dentil molding",
+      "in-law suite",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "symmetrical red-brick colonial"
+  },
+  {
+    "id": "AD-1195",
+    "name": "Birchwood Terrace Craftsman",
+    "style": "craftsman",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 1290,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "coffered ceilings",
+      "tapered porch columns",
+      "built-in cabinetry",
+      "mudroom",
+      "fireplace",
+      "bonus room over garage"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1196",
+    "name": "Aperture Point Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3410,
+    "stories": 2,
+    "garageBays": 4,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "crawl",
+      "pier"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "monochrome exterior",
+      "indoor-outdoor flow",
+      "cantilevered deck",
+      "floor-to-ceiling glass",
+      "flex room",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 2775,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1197",
+    "name": "Wentworth Court Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 4.5,
+    "sqft": 3680,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "symmetrical facade",
+      "dentil molding",
+      "twin fireplaces",
+      "storage loft",
+      "laundry on main",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 2775,
+    "imageStyle": "white clapboard colonial with black shutters"
+  },
+  {
+    "id": "AD-1198",
+    "name": "Pocket Quarters ADU",
+    "style": "adu",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 640,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "kitchenette",
+      "murphy bed ready",
+      "compact footprint",
+      "separate entrance",
+      "flex room",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "single-room efficiency ADU with tall windows"
+  },
+  {
+    "id": "AD-1199",
+    "name": "Kensington Station Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3370,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "family room",
+      "brick and siding mix",
+      "eat-in kitchen",
+      "vaulted ceilings",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1850,
+    "imageStyle": "two-story traditional with a front-load garage"
+  },
+  {
+    "id": "AD-1200",
+    "name": "Hollow Field Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1840,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "farmhouse sink",
+      "black window frames",
+      "kitchen island",
+      "laundry on main",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 950,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1201",
+    "name": "Sparrow Lane Cottage",
+    "style": "cottage",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 760,
+    "stories": 1.5,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "reading nook",
+      "board-formed entry",
+      "large windows",
+      "outdoor living",
+      "efficient layout"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "storybook cottage with dormers"
+  },
+  {
+    "id": "AD-1202",
+    "name": "Windmill Gate Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2200,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "basement",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "metal roof accents",
+      "wraparound porch",
+      "board and batten siding",
+      "double-height great room",
+      "walk-in pantry",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1475,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1203",
+    "name": "Clover Cottage Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1490,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "walkout"
+    ],
+    "lotFit": [
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "reading nook",
+      "front porch swing",
+      "efficient footprint",
+      "covered porch",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1400,
+    "imageStyle": "small gabled cottage with a picket fence"
+  },
+  {
+    "id": "AD-1204",
+    "name": "Midtown Pair Duplex",
+    "style": "duplex",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1830,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "shared firewall",
+      "rental income",
+      "mirrored units",
+      "bonus room",
+      "guest suite",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 975,
+    "imageStyle": "narrow-lot duplex with front-load garages"
+  },
+  {
+    "id": "AD-1205",
+    "name": "Twin Terrace Duplex",
+    "style": "duplex",
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 3500,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement",
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "per-unit laundry",
+      "shared firewall",
+      "rental income",
+      "outdoor living",
+      "large windows",
+      "bonus room"
+    ],
+    "description": "",
+    "priceUSD": 2425,
+    "imageStyle": "mirrored two-unit duplex with paired entries"
+  },
+  {
+    "id": "AD-1206",
+    "name": "Palma Palms Mediterranean",
+    "style": "mediterranean",
+    "beds": 5,
+    "baths": 5.5,
+    "sqft": 6280,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "corner"
+    ],
+    "features": [
+      "wine room",
+      "arched openings",
+      "summer kitchen",
+      "casita",
+      "fireplace",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 2475,
+    "imageStyle": "two-story Mediterranean with balconies"
+  },
+  {
+    "id": "AD-1207",
+    "name": "Little Nest ADU",
+    "style": "adu",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 870,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "open one-room layout",
+      "compact footprint",
+      "kitchenette",
+      "in-law suite",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 1625,
+    "imageStyle": "backyard casita with a small porch"
+  },
+  {
+    "id": "AD-1208",
+    "name": "Doubletree Terrace Duplex",
+    "style": "duplex",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2310,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "mirrored units",
+      "unit metering",
+      "split bedrooms",
+      "covered porch",
+      "walk-in pantry",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1275,
+    "imageStyle": "narrow-lot duplex with front-load garages"
+  },
+  {
+    "id": "AD-1209",
+    "name": "Sunset Prairie Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2190,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "wide hallways",
+      "no-step entry",
+      "side-entry laundry",
+      "single-level living",
+      "open concept",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 1650,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1210",
+    "name": "Hollow Ridge Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3360,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "shiplap accents",
+      "black window frames",
+      "kitchen island",
+      "in-law suite",
+      "screened porch",
+      "three-car garage"
+    ],
+    "description": "",
+    "priceUSD": 2675,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1211",
+    "name": "Kingsley Row Craftsman",
+    "style": "craftsman",
+    "beds": 1,
+    "baths": 1,
+    "sqft": 1330,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "exposed rafter tails",
+      "craftsman trim package",
+      "window seat",
+      "drop zone",
+      "kitchen island",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 925,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1212",
+    "name": "Horizon Loft Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3470,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "narrow"
+    ],
+    "features": [
+      "monochrome exterior",
+      "cantilevered deck",
+      "floating stair",
+      "flat roof planes",
+      "workshop space",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1875,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1213",
+    "name": "Windmill Creek Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 2160,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "farmhouse sink",
+      "wraparound porch",
+      "metal roof accents",
+      "workshop space",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1425,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1214",
+    "name": "Hawthorne Court Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2470,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "craftsman trim package",
+      "stone accents",
+      "storage loft",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1275,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1215",
+    "name": "Cottonwood Run Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2150,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "slab"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "attached shop bay",
+      "wide hallways",
+      "side-entry laundry",
+      "storage loft",
+      "guest suite"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1216",
+    "name": "Montecito Sol Mediterranean",
+    "style": "mediterranean",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2910,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "clay tile roof",
+      "summer kitchen",
+      "stucco exterior",
+      "pool bath",
+      "mudroom",
+      "screened porch"
+    ],
+    "description": "",
+    "priceUSD": 1300,
+    "imageStyle": "stucco villa with a clay tile roof"
+  },
+  {
+    "id": "AD-1217",
+    "name": "Camden Court Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1530,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "craftsman trim package",
+      "coffered ceilings",
+      "stone accents",
+      "open concept",
+      "workshop space",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 1075,
+    "imageStyle": "low-pitched gable with tapered porch columns"
+  },
+  {
+    "id": "AD-1218",
+    "name": "Foxglove Lane Cottage",
+    "style": "cottage",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1770,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "pier"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "cottage kitchen",
+      "efficient footprint",
+      "reading nook",
+      "kitchen island",
+      "home office",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 1700,
+    "imageStyle": "storybook cottage with dormers"
+  },
+  {
+    "id": "AD-1219",
+    "name": "Hamilton Landing Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2810,
+    "stories": 2,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "formal dining",
+      "twin fireplaces",
+      "symmetrical facade",
+      "center hall",
+      "flex room",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1925,
+    "imageStyle": "center-hall colonial with paired chimneys"
+  },
+  {
+    "id": "AD-1220",
+    "name": "Concord Landing Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 4030,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "center hall",
+      "symmetrical facade",
+      "twin fireplaces",
+      "butler's pantry",
+      "mudroom",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 1825,
+    "imageStyle": "symmetrical red-brick colonial"
+  },
+  {
+    "id": "AD-1221",
+    "name": "Ashgrove Point Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3990,
+    "stories": 2,
+    "garageBays": 4,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "family room",
+      "formal entry",
+      "arched interior openings",
+      "brick and siding mix",
+      "screened porch",
+      "open concept"
+    ],
+    "description": "",
+    "priceUSD": 3125,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1222",
+    "name": "Ironwood Barn Barndominium",
+    "style": "barndominium",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3420,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "roll-up door",
+      "RV bay",
+      "wide-open interior",
+      "post-frame construction",
+      "home office",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 2225,
+    "imageStyle": "black metal barndominium with a roll-up door"
+  },
+  {
+    "id": "AD-1223",
+    "name": "Ashgrove Place Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3980,
+    "stories": 2,
+    "garageBays": 4,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "brick and siding mix",
+      "eat-in kitchen",
+      "formal entry",
+      "flex room",
+      "split bedrooms",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 2300,
+    "imageStyle": "siding-and-stone traditional"
+  },
+  {
+    "id": "AD-1224",
+    "name": "Sage Bend Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 3,
+    "sqft": 1440,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl",
+      "slab"
+    ],
+    "lotFit": [
+      "wide",
+      "standard",
+      "corner"
+    ],
+    "features": [
+      "wide hallways",
+      "attached shop bay",
+      "no-step entry",
+      "split bedrooms",
+      "bonus room",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1225",
+    "name": "Sunset Trail Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2610,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "walkout"
+    ],
+    "lotFit": [
+      "corner",
+      "sloped"
+    ],
+    "features": [
+      "side-entry laundry",
+      "rear patio",
+      "attached shop bay",
+      "single-level living",
+      "outdoor living",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 1725,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1226",
+    "name": "Cottonwood Ranch Ranch",
+    "style": "ranch",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1060,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "wide"
+    ],
+    "features": [
+      "attached shop bay",
+      "wide hallways",
+      "side-entry laundry",
+      "split bedrooms",
+      "fireplace",
+      "in-law suite"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1227",
+    "name": "Foxglove Cottage Cottage",
+    "style": "cottage",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1170,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "narrow"
+    ],
+    "features": [
+      "reading nook",
+      "front porch swing",
+      "flex room",
+      "outdoor living",
+      "kitchen island",
+      "home office"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "small gabled cottage with a picket fence"
+  },
+  {
+    "id": "AD-1228",
+    "name": "Elkhorn Pass Cabin",
+    "style": "cabin",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 1950,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "pier"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "exposed beams",
+      "sleeping loft",
+      "lake views",
+      "hot tub deck",
+      "in-law suite",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 1350,
+    "imageStyle": "log-and-stone cabin in the trees"
+  },
+  {
+    "id": "AD-1229",
+    "name": "Concord Commons Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 3,
+    "sqft": 3120,
+    "stories": 1.5,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "butler's pantry",
+      "dentil molding",
+      "formal dining",
+      "shuttered windows",
+      "mudroom",
+      "workshop space"
+    ],
+    "description": "",
+    "priceUSD": 1425,
+    "imageStyle": "symmetrical red-brick colonial"
+  },
+  {
+    "id": "AD-1230",
+    "name": "Sunset Run Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2320,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "attached shop bay",
+      "single-level living",
+      "wide hallways",
+      "bonus room",
+      "mudroom",
+      "vaulted ceilings"
+    ],
+    "description": "",
+    "priceUSD": 975,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1231",
+    "name": "Alder Place Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1430,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "window seat",
+      "built-in cabinetry",
+      "exposed rafter tails",
+      "coffered ceilings",
+      "home office",
+      "storage loft"
+    ],
+    "description": "",
+    "priceUSD": 1100,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1232",
+    "name": "Ashford Creek Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1930,
+    "stories": 2,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "board and batten siding",
+      "wraparound porch",
+      "metal roof accents",
+      "shiplap accents",
+      "guest suite",
+      "kitchen island"
+    ],
+    "description": "",
+    "priceUSD": 1200,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1233",
+    "name": "Cornerstone Nest ADU",
+    "style": "adu",
+    "beds": 2,
+    "baths": 1,
+    "sqft": 600,
+    "stories": 1,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab"
+    ],
+    "lotFit": [
+      "corner",
+      "narrow"
+    ],
+    "features": [
+      "backyard cottage",
+      "murphy bed ready",
+      "open one-room layout",
+      "split bedrooms",
+      "guest suite",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "single-room efficiency ADU with tall windows"
+  },
+  {
+    "id": "AD-1234",
+    "name": "Solstice Point Contemporary",
+    "style": "contemporary",
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 5110,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "slab"
+    ],
+    "lotFit": [
+      "narrow",
+      "sloped"
+    ],
+    "features": [
+      "floating stair",
+      "monochrome exterior",
+      "cantilevered deck",
+      "fireplace",
+      "home office",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "cedar-and-glass modern box"
+  },
+  {
+    "id": "AD-1235",
+    "name": "Hollow Barn Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2210,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "double-height great room",
+      "wraparound porch",
+      "metal roof accents",
+      "open concept",
+      "mudroom",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1575,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1236",
+    "name": "Harvest Grove Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2400,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout"
+    ],
+    "lotFit": [
+      "wide",
+      "sloped"
+    ],
+    "features": [
+      "wraparound porch",
+      "double-height great room",
+      "fireplace",
+      "outdoor living",
+      "flex room",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1700,
+    "imageStyle": "gabled farmhouse with a deep front porch"
+  },
+  {
+    "id": "AD-1237",
+    "name": "Lantern Terrace Craftsman",
+    "style": "craftsman",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 1750,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl",
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "sloped",
+      "standard"
+    ],
+    "features": [
+      "built-in cabinetry",
+      "craftsman trim package",
+      "exposed rafter tails",
+      "stone accents",
+      "fireplace",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 900,
+    "imageStyle": "shingled craftsman bungalow"
+  },
+  {
+    "id": "AD-1238",
+    "name": "Concord Court Colonial",
+    "style": "colonial",
+    "beds": 4,
+    "baths": 4,
+    "sqft": 3740,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "sloped",
+      "standard",
+      "wide"
+    ],
+    "features": [
+      "butler's pantry",
+      "dentil molding",
+      "twin fireplaces",
+      "outdoor living",
+      "storage loft",
+      "walk-in pantry"
+    ],
+    "description": "",
+    "priceUSD": 2250,
+    "imageStyle": "symmetrical red-brick colonial"
+  },
+  {
+    "id": "AD-1239",
+    "name": "Redbud Rise Ranch",
+    "style": "ranch",
+    "beds": 3,
+    "baths": 2.5,
+    "sqft": 2050,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "wide",
+      "standard"
+    ],
+    "features": [
+      "attached shop bay",
+      "no-step entry",
+      "single-level living",
+      "rear patio",
+      "walk-in pantry",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 1300,
+    "imageStyle": "wide ranch with a covered rear patio"
+  },
+  {
+    "id": "AD-1240",
+    "name": "Sterling Terrace Craftsman",
+    "style": "craftsman",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2110,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "corner"
+    ],
+    "features": [
+      "built-in cabinetry",
+      "craftsman trim package",
+      "window seat",
+      "large windows",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 1250,
+    "imageStyle": "stone-and-shingle craftsman"
+  },
+  {
+    "id": "AD-1241",
+    "name": "Larkspur Basin Ranch",
+    "style": "ranch",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2440,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "single-level living",
+      "wide hallways",
+      "attached shop bay",
+      "rear patio",
+      "split bedrooms",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1000,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1242",
+    "name": "Cottonwood Rise Ranch",
+    "style": "ranch",
+    "beds": 2,
+    "baths": 2,
+    "sqft": 1520,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "walkout"
+    ],
+    "lotFit": [
+      "corner",
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "single-level living",
+      "side-entry laundry",
+      "mudroom",
+      "laundry on main"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "long single-story ranch with a low roofline"
+  },
+  {
+    "id": "AD-1243",
+    "name": "Grayson Barn Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2400,
+    "stories": 1.5,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "slab",
+      "crawl"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "black window frames",
+      "board and batten siding",
+      "wraparound porch",
+      "metal roof accents",
+      "open concept",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1475,
+    "imageStyle": "white board-and-batten with a black metal roof"
+  },
+  {
+    "id": "AD-1244",
+    "name": "Vantage Form Contemporary",
+    "style": "contemporary",
+    "beds": 5,
+    "baths": 4.5,
+    "sqft": 4210,
+    "stories": 2,
+    "garageBays": 3,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "upper",
+    "foundation": [
+      "basement"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped",
+      "narrow"
+    ],
+    "features": [
+      "floating stair",
+      "cantilevered deck",
+      "clerestory windows",
+      "monochrome exterior",
+      "large windows",
+      "split bedrooms"
+    ],
+    "description": "",
+    "priceUSD": 3500,
+    "imageStyle": "dark-clad contemporary with a cantilever"
+  },
+  {
+    "id": "AD-1245",
+    "name": "Vantage Plane Contemporary",
+    "style": "contemporary",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 2420,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "side",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "walkout",
+      "slab"
+    ],
+    "lotFit": [
+      "sloped",
+      "standard"
+    ],
+    "features": [
+      "floating stair",
+      "indoor-outdoor flow",
+      "open concept",
+      "bonus room",
+      "large windows"
+    ],
+    "description": "",
+    "priceUSD": 1300,
+    "imageStyle": "flat-roofed modern with large glazing"
+  },
+  {
+    "id": "AD-1246",
+    "name": "Grayson Meadow Modern Farmhouse",
+    "style": "modern-farmhouse",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3600,
+    "stories": 1,
+    "garageBays": 3,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "standard"
+    ],
+    "features": [
+      "farmhouse sink",
+      "metal roof accents",
+      "board and batten siding",
+      "double-height great room",
+      "in-law suite",
+      "drop zone"
+    ],
+    "description": "",
+    "priceUSD": 2875,
+    "imageStyle": "two-story farmhouse with dark trim"
+  },
+  {
+    "id": "AD-1247",
+    "name": "Stonegate Crossing Traditional",
+    "style": "traditional",
+    "beds": 4,
+    "baths": 3.5,
+    "sqft": 3320,
+    "stories": 1.5,
+    "garageBays": 0,
+    "garageOrientation": "none",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "slab",
+      "basement"
+    ],
+    "lotFit": [
+      "corner",
+      "standard"
+    ],
+    "features": [
+      "formal entry",
+      "keeping room",
+      "mudroom",
+      "vaulted ceilings",
+      "screened porch",
+      "fireplace"
+    ],
+    "description": "",
+    "priceUSD": 1950,
+    "imageStyle": "brick traditional with gabled dormers"
+  },
+  {
+    "id": "AD-1248",
+    "name": "Longview Bend Ranch",
+    "style": "ranch",
+    "beds": 2,
+    "baths": 1.5,
+    "sqft": 1030,
+    "stories": 1,
+    "garageBays": 1,
+    "garageOrientation": "front",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "basement",
+      "walkout"
+    ],
+    "lotFit": [
+      "standard",
+      "sloped"
+    ],
+    "features": [
+      "no-step entry",
+      "rear patio",
+      "laundry on main",
+      "in-law suite",
+      "fireplace",
+      "outdoor living"
+    ],
+    "description": "",
+    "priceUSD": 800,
+    "imageStyle": "brick ranch with a side-load garage"
+  },
+  {
+    "id": "AD-1249",
+    "name": "Granite Camp Cabin",
+    "style": "cabin",
+    "beds": 4,
+    "baths": 2.5,
+    "sqft": 1760,
+    "stories": 1,
+    "garageBays": 2,
+    "garageOrientation": "rear",
+    "primarySuiteFloor": "main",
+    "foundation": [
+      "crawl"
+    ],
+    "lotFit": [
+      "corner",
+      "wide"
+    ],
+    "features": [
+      "lake views",
+      "tongue-and-groove interior",
+      "sleeping loft",
+      "exposed beams",
+      "screened porch",
+      "mudroom"
+    ],
+    "description": "",
+    "priceUSD": 1575,
+    "imageStyle": "A-frame cabin with tall glass"
+  }
+]
